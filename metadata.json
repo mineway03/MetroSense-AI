@@ -1,0 +1,6 @@
+{
+  "name": "MetroSense AI",
+  "description": "AI-powered Pune Metro intelligence, crowd prediction, infrastructure condition monitoring, voice incident reporting, exit navigation, and public safety awareness platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
